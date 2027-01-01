@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login Admin — LMS LPI AL FATIH</title>
+    <link rel="icon" type="image/png" href="../images/favicon-alfatih.png?v=2">
+    <link rel="apple-touch-icon" href="../images/favicon-alfatih.png?v=2">
+
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet"></noscript>
+
+    <link rel="preload" as="style" href="../assets/app.css" /><link rel="modulepreload" as="script" href="../assets/app.js" /><link rel="stylesheet" href="../assets/app.css" /><script type="module" src="../assets/app.js"></script></head>
+<body class="min-vh-100 bg-white d-flex align-items-stretch">
+    <main class="container-fluid p-3 p-lg-4 d-flex flex-grow-1">
+        <div class="row g-4 flex-grow-1 w-100 m-0">
+            
+            <div class="col-12 col-lg-6 d-flex flex-column justify-content-between py-2 py-lg-4">
+                <div>
+                    <a href="../login.html" class="text-decoration-none small fw-bold text-alfatih-800">
+                        &larr; Ganti Peran
+                    </a>
+                </div>
+
+                <div class="mx-auto w-100 my-4" style="max-width: 390px;">
+                    <div class="text-center mb-4">
+                        <div class="d-inline-flex align-items-center justify-content-center rounded-4 bg-alfatih-900 p-2 mb-3 shadow-sm" style="width: 52px; height: 52px;">
+                            <img src="../images/favicon-alfatih.png" alt="AL FATIH" width="36" height="36" style="width: 36px; height: 36px; object-fit: contain;">
+                        </div>
+                        <h1 class="h4 fw-bold text-alfatih-950 mb-1">Selamat Datang di AL FATIH</h1>
+                        <p class="small text-secondary mb-0">
+                            Masuk ke portal LMS sebagai <strong class="text-alfatih-800">Admin</strong>
+                        </p>
+                    </div>
+
+                    <form id="login-role-form" data-target-url="../lms/admin/index.html" class="d-flex flex-column gap-3">
+                        <div>
+                            <label for="login-identifier" class="form-label small fw-semibold text-dark mb-1">
+                                Username / Email Admin
+                            </label>
+                            <input id="login-identifier"
+                                   type="text"
+                                   value="admin@alfatih.sch.id"
+                                   placeholder="Contoh: admin@alfatih.sch.id"
+                                   autocomplete="username"
+                                   required
+                                   class="form-control rounded-3 py-2 px-3">
+                        </div>
+
+                        <div>
+                            <label for="login-password" class="form-label small fw-semibold text-dark mb-1">
+                                Kata Sandi
+                            </label>
+                            <div class="input-group">
+                                <input id="login-password"
+                                       type="password"
+                                       value="alfatih123"
+                                       placeholder="Masukkan kata sandi"
+                                       autocomplete="current-password"
+                                       required
+                                       class="form-control rounded-start-3 py-2 px-3">
+                                <button id="toggle-password-btn"
+                                        type="button"
+                                        aria-label="Tampilkan kata sandi"
+                                        class="btn btn-outline-secondary rounded-end-3 px-3 small">
+                                    <span id="eye-icon-show">Lihat</span>
+                                    <span id="eye-icon-hide" class="d-none">Tutup</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-between pt-1">
+                            <div class="form-check mb-0">
+                                <input class="form-check-input" type="checkbox" id="rememberMe" checked>
+                                <label class="form-check-label small text-secondary" for="rememberMe">Ingat saya</label>
+                            </div>
+                            <a href="../kontak.html" class="small fw-semibold text-alfatih-800 text-decoration-none">
+                                Lupa kata sandi?
+                            </a>
+                        </div>
+
+                        <button type="submit" class="btn btn-alfatih py-3 mt-1">
+                            Lanjutkan sebagai Admin
+                        </button>
+                    </form>
+
+                    <div class="text-center mt-4">
+                        <a href="../kontak.html" class="small fw-semibold text-secondary text-decoration-none">
+                            Mengalami kendala masuk? Hubungi Admin
+                        </a>
+                    </div>
+                </div>
+
+                <div class="text-center small text-secondary">
+                    &copy; 2027 LPI AL FATIH Sidoarjo &bull;
+                    <a href="../index.html" class="text-alfatih-800 fw-semibold text-decoration-none">Kembali ke Website</a>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-6 d-none d-lg-flex">
+                <div class="auth-showcase-panel w-100 p-5 d-flex flex-column align-items-center justify-content-center text-center">
+                    <h2 class="h4 fw-bold text-alfatih-950 mb-2">Terpadu, Mudah &amp; Terhubung.</h2>
+                    <p class="small text-secondary mb-5" style="max-width: 340px;">
+                        Satu ekosistem digital LPI AL FATIH Sidoarjo yang menghubungkan Orang Tua, Guru, Siswa, dan Admin.
+                    </p>
+
+                    <div class="auth-hub-grid mb-4">
+                        <svg class="position-absolute top-0 start-0 w-100 h-100" viewBox="0 0 280 280" fill="none" aria-hidden="true">
+                            <line x1="28" y1="28" x2="252" y2="252" stroke="#166534" stroke-opacity="0.2" stroke-dasharray="4 4" />
+                            <line x1="252" y1="28" x2="28" y2="252" stroke="#166534" stroke-opacity="0.2" stroke-dasharray="4 4" />
+                            <line x1="140" y1="28" x2="140" y2="252" stroke="#166534" stroke-opacity="0.2" stroke-dasharray="4 4" />
+                            <line x1="28" y1="140" x2="252" y2="140" stroke="#166534" stroke-opacity="0.2" stroke-dasharray="4 4" />
+                            <rect x="28" y="28" width="224" height="224" rx="16" stroke="#166534" stroke-opacity="0.16" stroke-dasharray="4 4" />
+                        </svg>
+
+                        <div class="auth-hub-node" style="top: 0; left: 0;">Daycare</div>
+                        <div class="auth-hub-node" style="top: 0; left: 50%; transform: translateX(-50%);">KB &amp; TK</div>
+                        <div class="auth-hub-node" style="top: 0; right: 0;">Tahfidz</div>
+
+                        <div class="auth-hub-node" style="top: 50%; left: 0; transform: translateY(-50%);">Materi</div>
+                        <div class="auth-hub-center">
+                            <img src="../images/favicon-alfatih.png" alt="AL FATIH" width="46" height="46" style="width: 46px; height: 46px; object-fit: contain;">
+                        </div>
+                        <div class="auth-hub-node" style="top: 50%; right: 0; transform: translateY(-50%);">Sentra</div>
+
+                        <div class="auth-hub-node" style="bottom: 0; left: 0;">Tugas</div>
+                        <div class="auth-hub-node" style="bottom: 0; left: 50%; transform: translateX(-50%);">Rapor</div>
+                        <div class="auth-hub-node" style="bottom: 0; right: 0;">WA Guru</div>
+                    </div>
+
+                    <p class="small fst-italic fw-semibold text-alfatih-700 mb-0">
+                        &ldquo;Beraqidah, Berbudi, Berprestasi&rdquo;
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

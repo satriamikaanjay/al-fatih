@@ -7,262 +7,212 @@
     <link rel="icon" type="image/png" href="../../images/favicon-alfatih.png?v=2">
     <link rel="apple-touch-icon" href="../../images/favicon-alfatih.png?v=2">
 
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet"></noscript>
 
     <link rel="preload" as="style" href="../../assets/app.css" /><link rel="modulepreload" as="script" href="../../assets/app.js" /><link rel="stylesheet" href="../../assets/app.css" /><script type="module" src="../../assets/app.js"></script></head>
-<body class="min-h-screen bg-[#F5F9F6] text-slate-800 antialiased selection:bg-alfatih-200 selection:text-alfatih-950">
+<body class="min-vh-100 bg-surface">
 
     
-    <div class="min-h-screen flex">
-        
-        <aside class="hidden lg:flex lg:w-68 lg:flex-col lg:fixed lg:inset-y-0 bg-white border-r border-alfatih-900/10 z-30">
-            <div class="h-18 px-5 flex items-center border-b border-alfatih-900/10">
-                <a href="../../lms/admin/index.html">
-                    <div class="inline-flex items-center">
+    
+    <aside class="d-none d-lg-flex flex-column lms-sidebar lms-sidebar-fixed">
+        <div class="px-4 d-flex align-items-center border-bottom border-alfatih" style="height: 68px;">
+            <a href="../../lms/admin/index.html"><div class="d-inline-flex align-items-center">
     <img src="../../images/logo-alfatih.webp"
          alt="Lembaga Pendidikan Islam AL FATIH"
          width="254"
          height="110"
          decoding="async"
-         class="h-8 sm:h-9 w-auto object-contain select-none">
+         class="brand-logo-img is-compact">
 </div>
-                </a>
-            </div>
+</a>
+        </div>
 
-            <div class="p-4 border-b border-slate-100">
-                <div class="rounded-2xl bg-alfatih-50 border border-alfatih-200 p-3.5">
-                    <p class="text-[11px] font-semibold text-alfatih-700">Akun Admin</p>
-                    <p class="text-sm font-extrabold text-alfatih-950 mt-0.5">Admin AL FATIH</p>
-                    <p class="text-xs text-slate-600">Pengelola Website &amp; LMS</p>
-                </div>
-            </div>
-
-            <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-1.5" aria-label="Menu Orang Tua">
-                                                        <a href="../../lms/admin/index.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
-                        <span>Beranda Admin</span>
-                    </a>
-                                                        <a href="../../lms/admin/website.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
-                        <span>Kelola Website</span>
-                    </a>
-                                                        <a href="../../lms/admin/ppdb.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
-                        <span>Pendaftaran PPDB</span>
-                    </a>
-                                                        <a href="../../lms/admin/pengguna.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
-                        <span>Kelola Pengguna</span>
-                    </a>
-                                                        <a href="../../lms/admin/kelas.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors bg-alfatih-800 text-white font-bold shadow-xs">
-                        <svg class="w-5 h-5 shrink-0 text-alfatih-200" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
-                        <span>Sentra &amp; Pembagian Siswa</span>
-                    </a>
-                            </nav>
-
-            <div class="p-4 border-t border-slate-100 space-y-2">
-                <a href="../../index.html"
-                   class="flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-colors">
-                    Buka Website Sekolah
-                </a>
-                <a href="../../login.html"
-                   class="flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold transition-colors">
-                    Keluar
-                </a>
-            </div>
-        </aside>
-
-        
-        <div class="flex-1 flex flex-col min-w-0 lg:pl-68">
-            
-            <header class="sticky top-0 z-20 h-16 bg-white border-b border-alfatih-900/10 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
-                <div class="flex items-center gap-3 min-w-0">
-                    <h1 class="text-base sm:text-lg font-extrabold text-alfatih-950 truncate">
-                        Sentra &amp; Pembagian Siswa                    </h1>
-                </div>
-
-                
-                <button id="lms-menu-btn"
-                        type="button"
-                        class="lg:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-alfatih-800 text-white text-xs font-bold cursor-pointer shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-                    </svg>
-                    <span>Menu</span>
-                </button>
-            </header>
-
-            
-            <main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-4xl w-full mx-auto">
-                    <div id="admin-sentra-app" class="space-y-6">
-        
-        <div class="rounded-2xl bg-alfatih-50 border border-alfatih-200 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-                <span class="inline-block px-2.5 py-0.5 rounded-full bg-alfatih-800 text-white text-[11px] font-bold">
-                    Aturan Sentra AL FATIH
-                </span>
-                <h2 class="mt-2 text-base sm:text-lg font-extrabold text-alfatih-950">
-                    1 Guru = 1 Sentra (Maksimal 20 Anak)
-                </h2>
-                <p class="mt-1 text-xs sm:text-sm text-slate-600">
-                    Pilih guru di bawah ini lalu centang siswa yang diajar. Daftar kontak WA orang tua di halaman guru (misal <strong>Usth. Rahma</strong>) akan langsung mengikuti pilihan ini.
-                </p>
+        <div class="p-3 border-bottom">
+            <div class="rounded-3 bg-alfatih-50 border border-alfatih-200 p-3">
+                <div class="small fw-semibold text-alfatih-700" style="font-size: 0.72rem;">Akun Admin</div>
+                <div class="fw-bold text-alfatih-950">Admin AL FATIH</div>
+                <div class="small text-secondary" style="font-size: 0.78rem;">Pengelola Website &amp; LMS</div>
             </div>
         </div>
 
-        
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="admin-sentra-tabs">
-                            <button type="button"
-                        data-sentra-tab="rahma"
-                        class="text-left rounded-2xl border p-4 transition-all cursor-pointer bg-alfatih-800 text-white border-alfatih-800 shadow-sm">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="text-sm font-extrabold">Usth. Rahma, S.Pd</span>
-                        <span data-sentra-badge="rahma"
-                              class="px-2.5 py-0.5 rounded-full text-[11px] font-bold shrink-0 bg-white/20 text-white">
-                            0 / 20
-                        </span>
-                    </div>
-                    <p class="mt-1 text-xs text-alfatih-200">
-                        Sentra Persiapan (TK A)
-                    </p>
-                </button>
-                            <button type="button"
-                        data-sentra-tab="fatimah"
-                        class="text-left rounded-2xl border p-4 transition-all cursor-pointer bg-white text-alfatih-950 border-alfatih-900/10 hover:border-alfatih-300">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="text-sm font-extrabold">Usth. Fatimah, S.Pd</span>
-                        <span data-sentra-badge="fatimah"
-                              class="px-2.5 py-0.5 rounded-full text-[11px] font-bold shrink-0 bg-alfatih-100 text-alfatih-900">
-                            0 / 20
-                        </span>
-                    </div>
-                    <p class="mt-1 text-xs text-slate-500">
-                        Sentra Balok (KB)
-                    </p>
-                </button>
-                            <button type="button"
-                        data-sentra-tab="aminah"
-                        class="text-left rounded-2xl border p-4 transition-all cursor-pointer bg-white text-alfatih-950 border-alfatih-900/10 hover:border-alfatih-300">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="text-sm font-extrabold">Usth. Aminah</span>
-                        <span data-sentra-badge="aminah"
-                              class="px-2.5 py-0.5 rounded-full text-[11px] font-bold shrink-0 bg-alfatih-100 text-alfatih-900">
-                            0 / 20
-                        </span>
-                    </div>
-                    <p class="mt-1 text-xs text-slate-500">
-                        Sentra Bahan Alam (Daycare)
-                    </p>
-                </button>
-                    </div>
-
-        
-        <div class="rounded-2xl bg-white border border-alfatih-900/10 p-5 sm:p-6 shadow-xs space-y-4">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-slate-100">
-                <div>
-                    <h3 id="admin-sentra-heading" class="text-base font-extrabold text-alfatih-950">
-                        Siswa di Sentra Persiapan — Usth. Rahma, S.Pd
-                    </h3>
-                    <p class="text-xs text-slate-500 mt-0.5">
-                        Sentuh tombol di sebelah kanan nama siswa untuk memasukkan atau mengeluarkan dari sentra guru ini.
-                    </p>
-                </div>
-                <span id="admin-sentra-counter" class="w-fit px-3.5 py-1.5 rounded-xl bg-alfatih-100 text-alfatih-900 text-xs font-extrabold shrink-0">
-                    0 / 20 Anak
-                </span>
-            </div>
-
-            
-            <div id="admin-sentra-full-alert" class="hidden rounded-xl bg-gold-100 border border-gold-400/60 p-3.5 text-xs sm:text-sm font-bold text-alfatih-950">
-                Kapasitas sentra sudah penuh (maksimal 20 anak per guru).
-            </div>
-
-            <div id="admin-sentra-student-list" class="space-y-2.5"></div>
-        </div>
-
-        
-        <div class="rounded-2xl bg-white border border-alfatih-900/10 p-5 sm:p-6 shadow-xs space-y-4">
-            <div>
-                <h3 class="text-base font-extrabold text-alfatih-950">Tambah Siswa Baru ke Sentra Ini</h3>
-                <p class="text-xs text-slate-500 mt-0.5">Siswa baru akan otomatis masuk ke guru yang sedang dipilih dan muncul di halaman Chat WA Orang Tua guru tersebut.</p>
-            </div>
-
-            <form id="admin-add-student-form" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                <input id="admin-new-student-name" type="text" required placeholder="Nama Anak (Contoh: Bilal Al-Hafidz)"
-                       class="w-full rounded-xl border border-slate-300 bg-[#F8FAF9] px-4 py-3 text-sm focus:border-alfatih-700 focus:bg-white focus:outline-none">
-                <input id="admin-new-parent-name" type="text" required placeholder="Nama Orang Tua (Contoh: Ibu Sari)"
-                       class="w-full rounded-xl border border-slate-300 bg-[#F8FAF9] px-4 py-3 text-sm focus:border-alfatih-700 focus:bg-white focus:outline-none">
-                <input id="admin-new-parent-wa" type="tel" required placeholder="No. WA Ortu (Contoh: 081234567890)"
-                       class="w-full rounded-xl border border-slate-300 bg-[#F8FAF9] px-4 py-3 text-sm focus:border-alfatih-700 focus:bg-white focus:outline-none">
-                <div class="sm:col-span-3">
-                    <button type="submit"
-                            class="w-full sm:w-auto px-7 py-3 rounded-xl bg-alfatih-800 hover:bg-alfatih-900 text-white text-sm font-extrabold transition-colors cursor-pointer">
-                        + Tambah &amp; Masukkan ke Sentra
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-            </main>
-        </div>
-    </div>
-
-    
-    <div id="lms-backdrop"
-         class="fixed inset-0 z-40 bg-alfatih-950/50 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
-
-    <aside id="lms-mobile-sidebar"
-           class="fixed top-0 left-0 z-50 h-full w-76 max-w-[85vw] bg-white shadow-2xl -translate-x-full transition-transform duration-300 ease-out flex flex-col lg:hidden">
-        <div class="h-16 px-5 flex items-center justify-between border-b border-alfatih-900/10 shrink-0">
-            <span class="text-sm font-extrabold text-alfatih-950">Menu Admin</span>
-            <button type="button" data-close-lms-sidebar
-                    class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold cursor-pointer">
-                Tutup &times;
-            </button>
-        </div>
-
-        <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-1.5">
+        <nav class="flex-grow-1 overflow-auto p-3 d-flex flex-column gap-1">
                                             <a href="../../lms/admin/index.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
                     <span>Beranda Admin</span>
                 </a>
                                             <a href="../../lms/admin/website.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
                     <span>Kelola Website</span>
                 </a>
                                             <a href="../../lms/admin/ppdb.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
                     <span>Pendaftaran PPDB</span>
                 </a>
                                             <a href="../../lms/admin/pengguna.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
                     <span>Kelola Pengguna</span>
                 </a>
                                             <a href="../../lms/admin/kelas.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] bg-alfatih-800 text-white font-bold">
-                    <svg class="w-5 h-5 shrink-0 text-alfatih-200" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                                      class="lms-nav-item active">
+                    <svg width="20" height="20" style="color: #BBF7D0; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
                     <span>Sentra &amp; Pembagian Siswa</span>
                 </a>
                     </nav>
 
-        <div class="p-4 border-t border-slate-100 space-y-2 shrink-0">
-            <a href="../../index.html" class="flex items-center justify-center w-full py-2.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold">
-                Buka Website Sekolah
-            </a>
-            <a href="../../login.html" class="flex items-center justify-center w-full py-2.5 rounded-xl bg-red-50 text-red-700 text-xs font-bold">
-                Keluar
-            </a>
+        <div class="p-3 border-top d-flex flex-column gap-2">
+            <a href="../../index.html" class="btn btn-light btn-sm fw-bold rounded-3 py-2">Buka Website Sekolah</a>
+            <a href="../../login.html" class="btn btn-outline-danger btn-sm fw-bold rounded-3 py-2">Keluar</a>
         </div>
     </aside>
+
+    
+    <div class="lms-main-wrap d-flex flex-column min-vh-100">
+        <header class="sticky-top bg-white border-bottom border-alfatih px-3 px-sm-4 px-lg-5 d-flex align-items-center justify-content-between" style="height: 64px;">
+            <h1 class="h5 fw-bold text-alfatih-950 mb-0 text-truncate">Sentra &amp; Pembagian Siswa</h1>
+
+            <button type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#lmsMobileSidebar"
+                    aria-controls="lmsMobileSidebar"
+                    class="d-lg-none btn btn-alfatih btn-sm d-inline-flex align-items-center gap-2 px-3 py-2">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+                <span>Menu</span>
+            </button>
+        </header>
+
+        <main class="flex-grow-1 p-3 p-sm-4 p-lg-5 mx-auto w-100" style="max-width: 920px;">
+                <div id="admin-sentra-app" class="d-flex flex-column gap-4">
+        <div class="rounded-4 bg-alfatih-50 border border-alfatih-200 p-4">
+            <span class="badge rounded-pill bg-alfatih-800 text-white px-3 py-2 mb-2">Aturan Sentra AL FATIH</span>
+            <h2 class="h5 fw-bold text-alfatih-950 mb-1">1 Guru = 1 Sentra (Maksimal 20 Anak)</h2>
+            <p class="small text-secondary mb-0">
+                Pilih guru di bawah ini lalu atur siswa yang diajar. Daftar kontak WA orang tua di halaman guru (misal <strong>Usth. Rahma</strong>) akan otomatis mengikuti pilihan ini.
+            </p>
+        </div>
+
+        <div class="row g-3" id="admin-sentra-tabs">
+                            <div class="col-12 col-sm-4">
+                    <button type="button"
+                            data-sentra-tab="rahma"
+                            class="w-100 text-start rounded-4 border p-3 bg-alfatih-800 text-white border-0 shadow-sm">
+                        <div class="d-flex justify-content-between align-items-center gap-2">
+                            <span class="small fw-bold">Usth. Rahma, S.Pd</span>
+                            <span data-sentra-badge="rahma" class="badge rounded-pill bg-white bg-opacity-25 text-white">0 / 20</span>
+                        </div>
+                        <p class="small mb-0 mt-1 text-alfatih-200">Sentra Persiapan (TK A)</p>
+                    </button>
+                </div>
+                            <div class="col-12 col-sm-4">
+                    <button type="button"
+                            data-sentra-tab="fatimah"
+                            class="w-100 text-start rounded-4 border p-3 bg-white text-alfatih-950 border-alfatih">
+                        <div class="d-flex justify-content-between align-items-center gap-2">
+                            <span class="small fw-bold">Usth. Fatimah, S.Pd</span>
+                            <span data-sentra-badge="fatimah" class="badge rounded-pill bg-alfatih-100 text-alfatih-900">0 / 20</span>
+                        </div>
+                        <p class="small mb-0 mt-1 text-secondary">Sentra Balok (KB)</p>
+                    </button>
+                </div>
+                            <div class="col-12 col-sm-4">
+                    <button type="button"
+                            data-sentra-tab="aminah"
+                            class="w-100 text-start rounded-4 border p-3 bg-white text-alfatih-950 border-alfatih">
+                        <div class="d-flex justify-content-between align-items-center gap-2">
+                            <span class="small fw-bold">Usth. Aminah</span>
+                            <span data-sentra-badge="aminah" class="badge rounded-pill bg-alfatih-100 text-alfatih-900">0 / 20</span>
+                        </div>
+                        <p class="small mb-0 mt-1 text-secondary">Sentra Bahan Alam (Daycare)</p>
+                    </button>
+                </div>
+                    </div>
+
+        <div class="alfatih-card p-4 d-flex flex-column gap-3">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 pb-3 border-bottom">
+                <div>
+                    <h3 id="admin-sentra-heading" class="h6 fw-bold text-alfatih-950 mb-0">Siswa di Sentra Persiapan — Usth. Rahma, S.Pd</h3>
+                    <small class="text-secondary">Sentuh tombol di sebelah kanan nama siswa untuk memasukkan atau mengeluarkan dari sentra guru ini.</small>
+                </div>
+                <span id="admin-sentra-counter" class="badge bg-alfatih-100 text-alfatih-900 px-3 py-2 align-self-start align-self-sm-center">0 / 20 Anak</span>
+            </div>
+
+            <div id="admin-sentra-full-alert" class="d-none rounded-3 bg-gold-100 border p-3 small fw-bold text-alfatih-950">
+                Kapasitas sentra sudah penuh (maksimal 20 anak per guru).
+            </div>
+
+            <div id="admin-sentra-student-list" class="d-flex flex-column gap-2"></div>
+        </div>
+
+        <div class="alfatih-card p-4">
+            <h3 class="h6 fw-bold text-alfatih-950 mb-1">Tambah Siswa Baru ke Sentra Ini</h3>
+            <p class="small text-secondary mb-3">Siswa baru otomatis masuk ke guru terpilih dan tampil di halaman Chat WA Orang Tua guru tersebut.</p>
+
+            <form id="admin-add-student-form" class="row g-3">
+                <div class="col-sm-4">
+                    <input id="admin-new-student-name" type="text" required placeholder="Nama Anak (Contoh: Bilal Al-Hafidz)" class="form-control bg-surface rounded-3">
+                </div>
+                <div class="col-sm-4">
+                    <input id="admin-new-parent-name" type="text" required placeholder="Nama Orang Tua (Contoh: Ibu Sari)" class="form-control bg-surface rounded-3">
+                </div>
+                <div class="col-sm-4">
+                    <input id="admin-new-parent-wa" type="tel" required placeholder="No. WA Ortu (Contoh: 081234567890)" class="form-control bg-surface rounded-3">
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-alfatih px-4 py-2">+ Tambah &amp; Masukkan ke Sentra</button>
+                </div>
+            </form>
+        </div>
+    </div>
+        </main>
+    </div>
+
+    
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="lmsMobileSidebar" aria-labelledby="lmsMobileSidebarLabel" style="width: 290px;">
+        <div class="offcanvas-header border-bottom border-alfatih">
+            <h5 class="offcanvas-title fw-bold text-alfatih-950 fs-6" id="lmsMobileSidebarLabel">Menu Admin</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between p-3">
+            <nav class="d-flex flex-column gap-1">
+                                                        <a href="../../lms/admin/index.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                        <span>Beranda Admin</span>
+                    </a>
+                                                        <a href="../../lms/admin/website.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
+                        <span>Kelola Website</span>
+                    </a>
+                                                        <a href="../../lms/admin/ppdb.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
+                        <span>Pendaftaran PPDB</span>
+                    </a>
+                                                        <a href="../../lms/admin/pengguna.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
+                        <span>Kelola Pengguna</span>
+                    </a>
+                                                        <a href="../../lms/admin/kelas.html"
+                                              class="lms-nav-item active">
+                        <svg width="20" height="20" style="color: #BBF7D0; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                        <span>Sentra &amp; Pembagian Siswa</span>
+                    </a>
+                            </nav>
+
+            <div class="pt-3 border-top d-flex flex-column gap-2">
+                <a href="../../index.html" class="btn btn-light btn-sm fw-bold rounded-3 py-2">Buka Website Sekolah</a>
+                <a href="../../login.html" class="btn btn-outline-danger btn-sm fw-bold rounded-3 py-2">Keluar</a>
+            </div>
+        </div>
+    </div>
 </body>
 </html>

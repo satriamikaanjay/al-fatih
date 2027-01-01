@@ -7,105 +7,94 @@
     <link rel="icon" type="image/png" href="../../images/favicon-alfatih.png?v=2">
     <link rel="apple-touch-icon" href="../../images/favicon-alfatih.png?v=2">
 
-    <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.bunny.net/css?family=plus-jakarta-sans:400,500,600,700,800&display=optional" rel="stylesheet"></noscript>
 
     <link rel="preload" as="style" href="../../assets/app.css" /><link rel="modulepreload" as="script" href="../../assets/app.js" /><link rel="stylesheet" href="../../assets/app.css" /><script type="module" src="../../assets/app.js"></script></head>
-<body class="min-h-screen bg-[#F5F9F6] text-slate-800 antialiased selection:bg-alfatih-200 selection:text-alfatih-950">
+<body class="min-vh-100 bg-surface">
 
     
-    <div class="min-h-screen flex">
-        
-        <aside class="hidden lg:flex lg:w-68 lg:flex-col lg:fixed lg:inset-y-0 bg-white border-r border-alfatih-900/10 z-30">
-            <div class="h-18 px-5 flex items-center border-b border-alfatih-900/10">
-                <a href="../../lms/siswa/index.html">
-                    <div class="inline-flex items-center">
+    
+    <aside class="d-none d-lg-flex flex-column lms-sidebar lms-sidebar-fixed">
+        <div class="px-4 d-flex align-items-center border-bottom border-alfatih" style="height: 68px;">
+            <a href="../../lms/siswa/index.html"><div class="d-inline-flex align-items-center">
     <img src="../../images/logo-alfatih.webp"
          alt="Lembaga Pendidikan Islam AL FATIH"
          width="254"
          height="110"
          decoding="async"
-         class="h-8 sm:h-9 w-auto object-contain select-none">
+         class="brand-logo-img is-compact">
 </div>
-                </a>
+</a>
+        </div>
+
+        <div class="p-3 border-bottom">
+            <div class="rounded-3 bg-alfatih-50 border border-alfatih-200 p-3">
+                <div class="small fw-semibold text-alfatih-700" style="font-size: 0.72rem;">Akun Siswa</div>
+                <div class="fw-bold text-alfatih-950">Aisyah Zahra</div>
+                <div class="small text-secondary" style="font-size: 0.78rem;">Kelas TK A • Usth. Rahma</div>
             </div>
+        </div>
 
-            <div class="p-4 border-b border-slate-100">
-                <div class="rounded-2xl bg-alfatih-50 border border-alfatih-200 p-3.5">
-                    <p class="text-[11px] font-semibold text-alfatih-700">Akun Siswa</p>
-                    <p class="text-sm font-extrabold text-alfatih-950 mt-0.5">Aisyah Zahra</p>
-                    <p class="text-xs text-slate-600">Kelas TK A • Usth. Rahma</p>
-                </div>
-            </div>
-
-            <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-1.5" aria-label="Menu Orang Tua">
-                                                        <a href="../../lms/siswa/index.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
-                        <span>Beranda</span>
-                    </a>
-                                                        <a href="../../lms/siswa/materi.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
-                        <span>Materi Belajar</span>
-                    </a>
-                                                        <a href="../../lms/siswa/tugas.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
-                        <span>Tugas &amp; Kuis</span>
-                    </a>
-                                                        <a href="../../lms/siswa/rapor.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
-                        <span>Bintang &amp; Hasilku</span>
-                    </a>
-                                                        <a href="../../lms/siswa/jadwal.html"
-                                              class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-slate-700 font-semibold hover:bg-alfatih-50 hover:text-alfatih-900">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" /></svg>
-                        <span>Jadwal Kelasku</span>
-                    </a>
-                                                        <a href="https://wa.me/6285233341407?text=Assalamu%27alaikum+Ibu+Guru%2C+saya+Aisyah+Zahra+%28TK+A%29+bersama+orang+tua+ingin+bertanya+mengenai+kegiatan+belajar."
-                        target="_blank" rel="noopener noreferrer"                        class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] transition-colors text-alfatih-800 bg-alfatih-50/70 font-bold hover:bg-alfatih-100 mt-3 border border-alfatih-200/80">
-                        <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
-                        <span>Tanya Ibu Guru (WA)</span>
-                    </a>
-                            </nav>
-
-            <div class="p-4 border-t border-slate-100 space-y-2">
-                <a href="../../index.html"
-                   class="flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-colors">
-                    Buka Website Sekolah
+        <nav class="flex-grow-1 overflow-auto p-3 d-flex flex-column gap-1">
+                                            <a href="../../lms/siswa/index.html"
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                    <span>Beranda</span>
                 </a>
-                <a href="../../login.html"
-                   class="flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold transition-colors">
-                    Keluar
+                                            <a href="../../lms/siswa/materi.html"
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
+                    <span>Materi Belajar</span>
                 </a>
-            </div>
-        </aside>
+                                            <a href="../../lms/siswa/tugas.html"
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
+                    <span>Tugas &amp; Kuis</span>
+                </a>
+                                            <a href="../../lms/siswa/rapor.html"
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                    <span>Bintang &amp; Hasilku</span>
+                </a>
+                                            <a href="../../lms/siswa/jadwal.html"
+                                      class="lms-nav-item ">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" /></svg>
+                    <span>Jadwal Kelasku</span>
+                </a>
+                                            <a href="https://wa.me/6287840743071?text=Assalamu%27alaikum+Ibu+Guru%2C+saya+Aisyah+Zahra+%28TK+A%29+bersama+orang+tua+ingin+bertanya+mengenai+kegiatan+belajar."
+                    target="_blank" rel="noopener noreferrer"                    class="lms-nav-item wa-item mt-2">
+                    <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
+                    <span>Tanya Ibu Guru (WA)</span>
+                </a>
+                    </nav>
 
-        
-        <div class="flex-1 flex flex-col min-w-0 lg:pl-68">
-            
-            <header class="sticky top-0 z-20 h-16 bg-white border-b border-alfatih-900/10 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
-                <div class="flex items-center gap-3 min-w-0">
-                    <h1 class="text-base sm:text-lg font-extrabold text-alfatih-950 truncate">
-                        Tanya Ibu Guru                    </h1>
-                </div>
+        <div class="p-3 border-top d-flex flex-column gap-2">
+            <a href="../../index.html" class="btn btn-light btn-sm fw-bold rounded-3 py-2">Buka Website Sekolah</a>
+            <a href="../../login.html" class="btn btn-outline-danger btn-sm fw-bold rounded-3 py-2">Keluar</a>
+        </div>
+    </aside>
 
-                
-                <button id="lms-menu-btn"
-                        type="button"
-                        class="lg:hidden inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-alfatih-800 text-white text-xs font-bold cursor-pointer shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
-                    </svg>
-                    <span>Menu</span>
-                </button>
-            </header>
+    
+    <div class="lms-main-wrap d-flex flex-column min-vh-100">
+        <header class="sticky-top bg-white border-bottom border-alfatih px-3 px-sm-4 px-lg-5 d-flex align-items-center justify-content-between" style="height: 64px;">
+            <h1 class="h5 fw-bold text-alfatih-950 mb-0 text-truncate">Tanya Ibu Guru</h1>
 
-            
-            <main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-4xl w-full mx-auto">
-                    <div class="rounded-2xl bg-white border border-alfatih-900/10 shadow-xs overflow-hidden flex flex-col">
+            <button type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#lmsMobileSidebar"
+                    aria-controls="lmsMobileSidebar"
+                    class="d-lg-none btn btn-alfatih btn-sm d-inline-flex align-items-center gap-2 px-3 py-2">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+                <span>Menu</span>
+            </button>
+        </header>
+
+        <main class="flex-grow-1 p-3 p-sm-4 p-lg-5 mx-auto w-100" style="max-width: 920px;">
+                <div class="rounded-2xl bg-white border border-alfatih-900/10 shadow-xs overflow-hidden flex flex-col">
         <div class="bg-alfatih-800 text-white px-5 py-4 flex items-center gap-3">
             <div class="h-10 w-10 rounded-full bg-white/20 font-extrabold text-sm flex items-center justify-center shrink-0">
                 UR
@@ -146,65 +135,54 @@
             </button>
         </form>
     </div>
-            </main>
-        </div>
+        </main>
     </div>
 
     
-    <div id="lms-backdrop"
-         class="fixed inset-0 z-40 bg-alfatih-950/50 backdrop-blur-xs opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
-
-    <aside id="lms-mobile-sidebar"
-           class="fixed top-0 left-0 z-50 h-full w-76 max-w-[85vw] bg-white shadow-2xl -translate-x-full transition-transform duration-300 ease-out flex flex-col lg:hidden">
-        <div class="h-16 px-5 flex items-center justify-between border-b border-alfatih-900/10 shrink-0">
-            <span class="text-sm font-extrabold text-alfatih-950">Menu Siswa</span>
-            <button type="button" data-close-lms-sidebar
-                    class="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold cursor-pointer">
-                Tutup &times;
-            </button>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="lmsMobileSidebar" aria-labelledby="lmsMobileSidebarLabel" style="width: 290px;">
+        <div class="offcanvas-header border-bottom border-alfatih">
+            <h5 class="offcanvas-title fw-bold text-alfatih-950 fs-6" id="lmsMobileSidebarLabel">Menu Siswa</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup"></button>
         </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between p-3">
+            <nav class="d-flex flex-column gap-1">
+                                                        <a href="../../lms/siswa/index.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                        <span>Beranda</span>
+                    </a>
+                                                        <a href="../../lms/siswa/materi.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
+                        <span>Materi Belajar</span>
+                    </a>
+                                                        <a href="../../lms/siswa/tugas.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
+                        <span>Tugas &amp; Kuis</span>
+                    </a>
+                                                        <a href="../../lms/siswa/rapor.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                        <span>Bintang &amp; Hasilku</span>
+                    </a>
+                                                        <a href="../../lms/siswa/jadwal.html"
+                                              class="lms-nav-item ">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" /></svg>
+                        <span>Jadwal Kelasku</span>
+                    </a>
+                                                        <a href="https://wa.me/6287840743071?text=Assalamu%27alaikum+Ibu+Guru%2C+saya+Aisyah+Zahra+%28TK+A%29+bersama+orang+tua+ingin+bertanya+mengenai+kegiatan+belajar."
+                        target="_blank" rel="noopener noreferrer"                        class="lms-nav-item wa-item mt-2">
+                        <svg width="20" height="20" style="color: #64748B; flex-shrink: 0;" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
+                        <span>Tanya Ibu Guru (WA)</span>
+                    </a>
+                            </nav>
 
-        <nav class="flex-1 overflow-y-auto px-3 py-4 space-y-1.5">
-                                            <a href="../../lms/siswa/index.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
-                    <span>Beranda</span>
-                </a>
-                                            <a href="../../lms/siswa/materi.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg>
-                    <span>Materi Belajar</span>
-                </a>
-                                            <a href="../../lms/siswa/tugas.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25" /></svg>
-                    <span>Tugas &amp; Kuis</span>
-                </a>
-                                            <a href="../../lms/siswa/rapor.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
-                    <span>Bintang &amp; Hasilku</span>
-                </a>
-                                            <a href="../../lms/siswa/jadwal.html"
-                                      class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-slate-700 font-semibold hover:bg-alfatih-50">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5" /></svg>
-                    <span>Jadwal Kelasku</span>
-                </a>
-                                            <a href="https://wa.me/6285233341407?text=Assalamu%27alaikum+Ibu+Guru%2C+saya+Aisyah+Zahra+%28TK+A%29+bersama+orang+tua+ingin+bertanya+mengenai+kegiatan+belajar."
-                    target="_blank" rel="noopener noreferrer"                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-[15px] text-alfatih-800 bg-alfatih-50/70 font-bold hover:bg-alfatih-100 mt-3 border border-alfatih-200/80">
-                    <svg class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" /></svg>
-                    <span>Tanya Ibu Guru (WA)</span>
-                </a>
-                    </nav>
-
-        <div class="p-4 border-t border-slate-100 space-y-2 shrink-0">
-            <a href="../../index.html" class="flex items-center justify-center w-full py-2.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold">
-                Buka Website Sekolah
-            </a>
-            <a href="../../login.html" class="flex items-center justify-center w-full py-2.5 rounded-xl bg-red-50 text-red-700 text-xs font-bold">
-                Keluar
-            </a>
+            <div class="pt-3 border-top d-flex flex-column gap-2">
+                <a href="../../index.html" class="btn btn-light btn-sm fw-bold rounded-3 py-2">Buka Website Sekolah</a>
+                <a href="../../login.html" class="btn btn-outline-danger btn-sm fw-bold rounded-3 py-2">Keluar</a>
+            </div>
         </div>
-    </aside>
+    </div>
 </body>
 </html>
